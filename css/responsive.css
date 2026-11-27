@@ -1,0 +1,187 @@
+/* Tablet: 8 columns / margin 40px / gutter 20px */
+@media (max-width: 1023px) {
+  :root {
+    --grid-columns: 8;
+    --grid-margin: 40px;
+    --grid-gutter: 20px;
+    --section-gap: 8rem;
+  }
+  .header_wrap, .header_L, .header_R, .header_R_1, .header_R_2 {
+    gap: 1.2rem;
+  }
+  .header_L .logo {
+    font-size: 2rem;
+  }
+  .header_L .hyeinCho, .header_R {
+    font-size: 1.4rem;
+  }
+  .hero_img_wrap {
+    min-height: 53rem;
+  }
+  .hero_text {
+    grid-column: 1 / 7;
+    padding-top: 6rem;
+  }
+  .profile {
+    grid-column: 4 / -1;
+  }
+  .hero_meta {
+    max-width: 35rem;
+  }
+  .ability_card {
+    grid-column: span 4;
+  }
+  .mouse_position .you {
+    font-size: 3.4rem;
+  }
+  .footer_wrap {
+    min-height: 48rem;
+  }
+}
+/* Mobile: 4 columns / margin 20px / gutter 16px */
+@media (max-width: 767px) {
+  :root {
+    --grid-columns: 4;
+    --grid-margin: 20px;
+    --grid-gutter: 16px;
+    --section-gap: 6.4rem;
+  }
+  h2 {
+    font-size: 3.4rem;
+  }
+  .header_wrap {
+    flex-wrap: wrap;
+    justify-content: center;
+    padding-block: 1rem;
+  }
+  .header_L {
+    justify-content: center;
+    width: 100%;
+  }
+  .header_R {
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+    white-space: normal;
+  }
+  .header_R_2 .language, .header_R_2 .contact {
+    padding: .4rem .8rem;
+  }
+  #hero {
+    padding-block: 3rem 5rem;
+  }
+  .hero_img_wrap {
+    min-height: 0;
+  }
+  .hero_text {
+    grid-column: 1 / -1;
+    grid-row: 1;
+    padding-top: 3rem;
+  }
+  .intro {
+    font-size: clamp(2.7rem, 7vw, 3.8rem);
+  }
+  .hero_meta {
+    margin-top: 2.4rem;
+    gap: 1.4rem;
+    font-size: 1.3rem;
+  }
+  .light {
+    width: 100%;
+  }
+  .profile {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    width: 88%;
+    justify-self: center;
+    margin-block: 2rem 0;
+  }
+  #how_hunt {
+    padding-bottom: 5rem;
+  }
+  #how_hunt .card_wrap {
+    grid-template-columns: 1fr;
+  }
+  #how_hunt .card_wrap > div {
+    max-width: 42rem;
+    width: 100%;
+    justify-self: center;
+  }
+  .hunt_wrap .i {
+    padding-top: 3rem;
+  }
+  .hunt_img {
+    height: 25rem;
+  }
+  .mouse_position {
+    flex-wrap: wrap;
+    gap: 1.6rem;
+    text-align: center;
+  }
+  .mouse_position .you {
+    font-size: 2.8rem;
+  }
+  .position_box {
+    font-size: 2.8rem;
+    min-width: 12rem;
+  }
+  #projects {
+    padding-top: 0;
+  }
+  #projects h2 {
+    margin-bottom: 1rem;
+  }
+  #projects .text_wrap {
+    grid-template-columns: 1fr;
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+    gap: 2rem;
+  }
+  #projects .text_R {
+    text-align: left;
+  }
+  #projects .text_wrap h3 {
+    font-size: 2.4rem;
+  }
+  #ability h2 {
+    margin-bottom: 2.4rem;
+  }
+  .ability_card {
+    grid-column: span 2;
+    min-height: 15rem;
+    padding: 2rem 1.2rem;
+  }
+  .ability_title {
+    font-size: 1.9rem;
+    overflow-wrap: anywhere;
+  }
+  .ability_card p {
+    font-size: 1.4rem;
+  }
+  .ability_wrap {
+    padding-bottom: 3rem;
+  }
+  .words_wrap > img {
+    margin-bottom: 2.4rem;
+  }
+  .footer_wrap {
+    min-height: 35rem;
+  }
+  .footer_message {
+    font-size: 1.3rem;
+  }
+  .email {
+    margin-block: 1.6rem 2.4rem;
+  }
+  .footer_meta {
+    font-size: 1.2rem;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .profile img {
+    transition: none;
+  }
+}
