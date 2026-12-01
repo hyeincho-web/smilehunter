@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="48" height="48"
+     viewBox="0 0 48 48"
+     fill="none">
+
+  <defs>
+    <radialGradient id="luminate">
+      <stop offset="0%" stop-color="#E9B83D" stop-opacity="1"/>
+      <stop offset="30%" stop-color="#E9B83D" stop-opacity="0.72"/>
+      <stop offset="65%" stop-color="#E9B83D" stop-opacity="0.19"/>
+      <stop offset="100%" stop-color="#E9B83D" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <circle cx="24" cy="24" r="23" fill="url(#luminate)"/>
+
+  <path d="M9 18V9H18 M30 9H39V18 M39 30V39H30 M18 39H9V30"
+        stroke="#E9B83D"
+        stroke-width="2.2"
+        stroke-linecap="round"
+        stroke-linejoin="round"/>
+
+  <circle cx="24" cy="24" r="8.5"
+          stroke="#E9B83D"
+          stroke-width="1.5"/>
+
+  <path d="M24 11Q25.5 22.5 37 24Q25.5 25.5 24 37Q22.5 25.5 11 24Q22.5 22.5 24 11Z"
+        fill="#E9B83D"/>
+
+</svg>
