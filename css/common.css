@@ -1,0 +1,156 @@
+@charset "UTF-8";
+@import url("https://cdn.jsdelivr.net/gh/sunghyunzz/eulyoo1945/eulyoo1945.css");
+@import url("https://cdn.jsdelivr.net/gh/wanteddev/wanted-sans@v1.0.1/packages/wanted-sans/fonts/webfonts/variable/split/WantedSansVariable.min.css");
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap");
+
+:root {
+  --grid-columns: 12;
+  --grid-margin: 80px;
+  --grid-gutter: 24px;
+  --max-width: 1440px;
+  --section-gap: 12rem;
+  --1-DeepWarmBlack: #110e0b;
+  --2-PhotographicBlue: #176b91;
+  --3-EarthBrown: #6c5742;
+  --4-SmileYellow: #e9b83d;
+  --5-EditorialPaper: #efe8de;
+  --1-1-DWB-gra-1: #4b433d;
+  --1-2-DWB-gra-2: #b8aca1;
+  --2-1-PB-gra-1: #3688ad;
+  --2-2-PB-gra-2: #709cb2;
+  --3-1-EB-gra-1: #8e7258;
+  --3-2-EB-gra-2: #c1a991;
+  --4-1-SY-gra-1: #efc65d;
+  --4-2-SY-gra-2: #f7dea0;
+  --5-1-EP-gra-1: #d6c7b7;
+  --5-2-EP-gra-2: #c1a991;
+  --serif: "Eulyoo1945", "Noto Serif CJK KR", Georgia, serif;
+  --sans: "WantedSansVariable", "Noto Sans CJK KR", Arial, sans-serif;
+  --eng: "Cormorant Garamond", Georgia, serif;
+  --logo: "Rubik";
+}
+* {
+  box-sizing: border-box;
+}
+html {
+  font-size: 62.5%;
+  scroll-behavior: smooth;
+}
+body {
+  margin: 0;
+  min-height: 100vh;
+  line-height: 1.6;
+  color: var(--5-EditorialPaper);
+  background: linear-gradient(
+    180deg,
+    #110e0b 0%,
+    #2b241e 20%,
+    #55493c 42%,
+    #8e7e6c 68%,
+    #c1a991 100%
+  );
+  background-repeat: no-repeat;
+  cursor: url(../img/cursor-aim.svg);
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+p,
+figure,
+ul,
+dl,
+dd {
+  margin: 0;
+  padding: 0;
+}
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+button {
+  font: inherit;
+  cursor: pointer;
+}
+a {
+  text-decoration: none;
+  color: inherit;
+}
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--4-SmileYellow);
+  outline-offset: 4px;
+}
+header span {
+  font-weight: 400;
+}
+.container {
+  width: 100%;
+  max-width: var(--max-width);
+  margin-inline: auto;
+  padding-inline: var(--grid-margin);
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(var(--grid-columns), minmax(0, 1fr));
+  gap: var(--grid-gutter);
+}
+.header_wrap,
+.hero_wrap,
+.hunt_wrap,
+.spacetimes_wrap,
+.undercontrol_wrap {
+  grid-column: 1 / -1;
+  min-width: 0;
+}
+.logo {
+  font-family: "Rubik", Arial, sans-serif;
+  font-weight: 900;
+  font-style: italic;
+}
+h1,
+h2,
+h3,
+h4,
+h5 {
+  font-family: var(--serif);
+  font-weight: normal;
+  line-height: 1.24;
+}
+h1 {
+  font-size: 5.6rem;
+}
+h2 {
+  font-size: 4.8rem;
+}
+h3 {
+  font-size: 3.6rem;
+}
+h4 {
+  font-size: 2.4rem;
+}
+h5 {
+  font-size: 1.6rem;
+}
+p,
+dl {
+  font-family: var(--sans);
+  font-size: 1.6rem;
+  font-weight: normal;
+}
+.eng {
+  font-family: var(--eng);
+  font-weight: normal;
+}
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
